@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Rippling Flex Benefits](https://rippling.com)**  
-
-  Unified HRIS and benefits administration platform automating FSA, HSA, commuter, and COBRA enrollments alongside payroll deductions, carrier EDI feeds, and tax compliance.
-
-
-
-- **[Forma](https://joinforma.com)**  
-
-  Modern flexible employee benefits platform specializing in customizable Lifestyle Spending Accounts (LSAs), global wellness/family/learning stipends, and pre-tax HSA/FSA/commuter accounts.
-
-
-
-- **[Benepass](https://getbenepass.com)**  
-
-  Card-first employee benefits and perks platform uniting pre-tax accounts (HSA, FSA, commuter) and post-tax stipends on a single smart Visa card with automated merchant-category controls.
-
-
-
-- **[Compt](https://compt.io)**  
-
-  Tax-compliant employee stipend and Lifestyle Spending Account (LSA) software allowing distributed teams to reimburse wellness, home-office, food, and professional development perks with 100% IRS/tax compliance.
-
-
-
-- **[Espresa](https://espresa.com)**  
-
-  Global Lifestyle Spending Account (LSA), employee resource group (ERG), recognition, and wellness program platform supporting multi-currency allowances across 75+ countries.
-
-
-
-- **[Fringe (Lifestyle Spending & Perks Marketplace)](https://fringe.us)**  
-
-  Personalized lifestyle benefits marketplace giving employees monthly stipend points to choose from hundreds of wellness, food, childcare, travel, and productivity vendors.
-
-
-
-- **[WEX Health](https://wexinc.com)**  
-
-  Enterprise consumer-directed healthcare and benefits administration cloud powering HSAs, FSAs, HRAs, COBRA, and commuter benefit accounts for employers and health plans.
-
-
-
-- **[HealthEquity](https://healthequity.com)**  
-
-  Industry-leading Health Savings Account (HSA) custodian and benefits administrator managing FSAs, HRAs, commuter benefits, and COBRA compliance for enterprise workforces.
-
-
-
-- **[Lively](https://livelyme.com)**  
-
-  Modern, user-centric HSA, FSA, HRA, and Lifestyle Spending Account platform offering zero-fee employee HSAs, investment options, and automated payroll sync.
-
-
-
-- **[Navia Benefit Solutions](https://naviabenefits.com)**  
-
-  Comprehensive employee benefits administrator managing Section 125 cafeteria plans, FSAs, HSAs, HRAs, commuter transit benefits, and custom wellness stipends.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Rippling Flex Benefits](https://rippling.com)** | Unified HRIS and benefits administration platform automating FSA, HSA, commuter, and COBRA enrollments alongside payroll deductions, carrier EDI feeds, and tax compliance. | Starts at **$8/employee/month** (+ ~$35–$40/month base fee; Benefits Admin is a modular add-on) | **No general free trial** (guided demos only); **6 months free** for eligible VC-backed startups; **14-day trial** for standalone IT management |
+| **[Forma](https://joinforma.com)** | Modern flexible employee benefits platform specializing in customizable Lifestyle Spending Accounts (LSAs), global wellness/family/learning stipends, and pre-tax HSA/FSA/commuter accounts. | **Custom quote-only** (no public PEPM; scales by headcount, account types, and modules) | **No self-serve free trial** (demo & sales consultation only) |
+| **[Benepass](https://getbenepass.com)** | Card-first employee benefits and perks platform uniting pre-tax accounts (HSA, FSA, commuter) and post-tax stipends on a single smart Visa card with automated merchant-category controls. | **Custom quote-only** (no public PEPM; scales by headcount, benefit mix, and global distribution) | **No self-serve free trial** (demo & sales consultation only) |
+| **[Compt](https://compt.io)** | Tax-compliant employee stipend and Lifestyle Spending Account (LSA) software allowing distributed teams to reimburse wellness, home-office, food, and professional development perks with 100% IRS/tax compliance. | Starts at **$3,000/year** flat annual fee (up to 50 employees; $0 PEPM, no prefunding required) | **No free trial** (custom demo & strategy consultation only) |
+| **[Espresa](https://espresa.com)** | Global Lifestyle Spending Account (LSA), employee resource group (ERG), recognition, and wellness program platform supporting multi-currency allowances across 75+ countries. | **Custom quote-only** (no public PEPM; scales by org size, modules, and HRIS/payroll integrations) | **No standard free trial** (personalized demo & consultation only) |
+| **[Fringe](https://fringe.us)** | Personalized lifestyle benefits marketplace giving employees monthly stipend points to choose from hundreds of wellness, food, childcare, travel, and productivity vendors. | Starts at **$2–$3/employee/month** ($3 PEPM under 1,000 employees; $2 PEPM for larger tiers; **$0 platform fee** for ADP Workforce Now recognition) | **No self-serve free trial** (product demo & walkthroughs only; free recognition tier when bundled with ADP Workforce Now) |
+| **[WEX Health](https://wexinc.com)** | Enterprise consumer-directed healthcare and benefits administration cloud powering HSAs, FSAs, HRAs, COBRA, and commuter benefit accounts for employers and health plans. | **Custom quote-only** for employers (direct consumer HSA ~$2.50/month admin fee) | **No free trial** (enterprise implementation & sales demo only) |
+| **[HealthEquity](https://healthequity.com)** | Industry-leading Health Savings Account (HSA) custodian and benefits administrator managing FSAs, HRAs, commuter benefits, and COBRA compliance for enterprise workforces. | Standard HSA starts at **$2.50/account/month** (Fee-Waiver HSA ~$3.95/mo); FSA/HRA **$1.95–$3.45/participant/month** (+ ~$100–$500/yr setup/renewal fee) | **No free trial** (sales demo & broker/employer quote only) |
+| **[Lively](https://livelyme.com)** | Modern, user-centric HSA, FSA, HRA, and Lifestyle Spending Account platform offering zero-fee employee HSAs, investment options, and automated payroll sync. | **$0/employee/month** base for employers with **$200/month minimum**; **$0/month** for individuals/families | **Free forever for individuals/families** ($0 monthly maintenance, opening, closing, or transfer fees); employer accounts require **$200/mo minimum** |
+| **[Navia Benefit Solutions](https://naviabenefits.com)** | Comprehensive employee benefits administrator managing Section 125 cafeteria plans, FSAs, HSAs, HRAs, commuter transit benefits, and custom wellness stipends. | Small groups (≤15 FSA participants) **~$1,000/year** flat; standard groups **~$5.00 PEPM** ($50/mo min + ~$600/yr plan fee); large groups (100+) **$2.50–$5.50 PEPM** | **No free trial** (custom implementation & sales proposal only) |
 
 
 
