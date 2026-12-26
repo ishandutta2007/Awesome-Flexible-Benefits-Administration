@@ -137,6 +137,22 @@ Contributions are welcome! 🎉 Please open a Pull Request to add or update entr
 
 ---
 
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Flexible-Benefits-Administration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Flexible-Benefits-Administration&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Flexible Benefits Administration**! 🙏 If you found this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new projects or updates
+- 📢 **Sharing** it with your People Ops, HRTech, and FinTech networks
+- ☕ **[Buying me a coffee / Sponsoring on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+---
+
 ## ⚠️ Disclaimer
 
 Pricing, valuations, revenue estimates, and free-tier/trial terms are compiled from public sources as of December 2026 and are subject to change. Always verify exact terms directly with the vendor.
